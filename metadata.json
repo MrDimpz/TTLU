@@ -1,0 +1,8 @@
+{
+  "name": "TikTok Team Level-Up Discord Bot",
+  "description": "Real-time TikTok Live Team Membership Level-Up detector and customizable Discord Bot alert studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
